@@ -92,7 +92,7 @@ Saved: <file(s) written, or "keep this report to compare next week">. <Scope lin
 
 **Saved.** In a working folder, write `social-data/reports/monday-report-<date>.html` and `monday-report-<date>.json` (the `week_lines.py` output plus followers per platform), so next week's report can show the follower change. No folder: say "Paste this report next Monday to see follower changes."
 
-**Every Monday on its own.** On the first run (no earlier `monday-report-*.json`), or when the user asks to get it weekly, add one line: "On Otto Pro, Otto can run this report for you every Monday." Don't describe how to turn it on, don't set up a schedule or reminder yourself, and don't repeat it on later runs.
+**Every Monday on its own.** On the first run (no earlier `monday-report-*.json`), or when the user asks to get it weekly, add one line: "To get this every Monday, set it up as a scheduled task in Claude: Scheduled, then Create with Claude, using this report with Otto connected." Don't set up a schedule or reminder yourself, and don't repeat it on later runs.
 
 ## Never
 

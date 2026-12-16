@@ -12,7 +12,7 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-0b0b0b" alt="MIT license"></a>
   <img src="https://img.shields.io/badge/skills-39-0b0b0b" alt="39 skills">
   <img src="https://img.shields.io/badge/prompts-6-0b0b0b" alt="6 prompts">
-  <img src="https://img.shields.io/badge/version-0.1.9-0b0b0b" alt="version 0.1.9">
+  <img src="https://img.shields.io/badge/version-0.1.10-0b0b0b" alt="version 0.1.10">
 </p>
 
 ---
@@ -140,7 +140,7 @@ The business in these pictures is invented. The numbers are demo data, not a cus
 <details>
 <summary><b>Do I need an Otto account?</b></summary>
 
-Yes. The report reads the Instagram, Page and channel you connected. A missing platform is named and skipped.
+Yes. The report reads the Instagram, Page and channel you connected. A missing platform is named and skipped. Connecting Otto and reading your accounts is free on every plan.
 </details>
 
 <details>
@@ -161,6 +161,42 @@ The prompts stand on their own. The kickoffs in those packs make the later promp
 The prompt asks which one before any numbers.
 </details>
 
+<details>
+<summary><b>What's in this pack?</b></summary>
+
+Its own six prompts and the `monday-report` skill, plus every skill from the Instagram creator and YouTube creator packs. Install this one and you have all three.
+</details>
+
+<details>
+<summary><b>Which platforms does the weekly report cover?</b></summary>
+
+Instagram, Facebook and YouTube, each against its own usual week: the median of the four weeks before. If those weeks are empty or very uneven, it gives this week and the range instead of a median.
+</details>
+
+<details>
+<summary><b>Can one video really become five posts?</b></summary>
+
+Prompt 1 turns your latest YouTube video into 2 Shorts, 2 reels, a carousel and a Facebook post, fitted to what has worked on each account, with a 7-day order. They are drafts; nothing is posted.
+</details>
+
+<details>
+<summary><b>What can Otto see across my accounts?</b></summary>
+
+Only the Instagram account, Facebook Page and YouTube channel you connected and picked. It reads views, comments and audience breakdowns where each platform returns them. The prompts only read.
+</details>
+
+<details>
+<summary><b>Is the Social + YouTube pack free?</b></summary>
+
+Yes. The prompts and skills are free and MIT licensed, and connecting Otto and reading your accounts is free on every plan. Posting, scheduling, comment auto-replies, the Otto app, and changing an ad, a budget or an audience through Otto are Otto Pro.
+</details>
+
+<details>
+<summary><b>Does it work in ChatGPT, and do I need Claude Code?</b></summary>
+
+The prompts work in Claude or ChatGPT with Otto connected, with nothing to install. The skills are for Claude, and you don't need Claude Code: in claude.ai or the desktop app, download the skill zips from the latest release and upload each one in Settings, Capabilities, Skills. In Claude Code, the two install commands above add the whole pack.
+</details>
+
 ## License
 
-MIT. Made by [Otto Webmaster](https://ottowebmaster.com). More skills: [otto-content-skills](https://github.com/ottowebmaster/otto-content-skills).
+MIT. Made by [Otto Webmaster](https://ottowebmaster.com). More packs and skills: every public Otto repo is at [github.com/ottowebmaster](https://github.com/ottowebmaster).
