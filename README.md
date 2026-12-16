@@ -2,7 +2,7 @@
   <img src="assets/banner.png" alt="Otto Social and YouTube pack: one weekly report and one video turned into posts" width="100%">
 </p>
 
-<h3 align="center">One report across Instagram, Facebook and YouTube, and one video turned into posts.<br><sub>Works in Claude or ChatGPT once Otto is connected.</sub></h3>
+<h3 align="center">One report across Instagram, Facebook and YouTube, and one video turned into posts.<br><sub>Free: the prompts and skills are MIT licensed, and connecting Otto costs nothing.<br>Built and tested on Claude. The prompts also work in ChatGPT with Otto connected.</sub></h3>
 
 <p align="center">
   <a href="https://ottowebmaster.com/mcp"><img src="https://img.shields.io/badge/Connect%20Otto%20to%20Claude-1E9CF3?style=for-the-badge" alt="Connect Otto to Claude"></a>
@@ -12,7 +12,7 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-0b0b0b" alt="MIT license"></a>
   <img src="https://img.shields.io/badge/skills-39-0b0b0b" alt="39 skills">
   <img src="https://img.shields.io/badge/prompts-6-0b0b0b" alt="6 prompts">
-  <img src="https://img.shields.io/badge/version-0.1.7-0b0b0b" alt="version 0.1.7">
+  <img src="https://img.shields.io/badge/version-0.1.8-0b0b0b" alt="version 0.1.8">
 </p>
 
 ---
@@ -23,21 +23,22 @@
 - **Why it's different:** Each platform is compared with its own usual week, the median of the four weeks before. A platform that isn't connected is left out, not guessed.
 - **What you get:** A 7-day order for one video, a two-week plan, and the topics that work in more than one place.
 - **Start:** Connect the accounts you actually post on, then paste prompt 1 or 2 in [PROMPTS.md](PROMPTS.md).
+- **Cost:** free. The prompts and skills are MIT licensed, and connecting Otto to Claude or ChatGPT costs nothing. The few steps that need Otto Pro are named under [Good to know](#good-to-know).
 
 ## See it
 
 Ask for one weekly report across every channel.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/result-dark.png">
-  <img src="assets/result-light.png" alt="Demo Monday report for Neha's yoga: YouTube 9,100 views at 1.4 times its usual week, Instagram 4,200, Facebook 1,600">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/result-dark.webp">
+  <img src="assets/result-light.webp" alt="Demo Monday report for Neha's yoga: YouTube 9,100 views at 1.4 times its usual week, Instagram 4,200, Facebook 1,600">
 </picture>
 
 One video becomes a Short, a reel and a Page post, on different days.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/next-dark.png">
-  <img src="assets/next-light.png" alt="Demo release order for Neha's yoga: a Short on Tuesday, a reel on Thursday, a Facebook post on Saturday, nothing scheduled">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/next-dark.webp">
+  <img src="assets/next-light.webp" alt="Demo release order for Neha's yoga: a Short on Tuesday, a reel on Thursday, a Facebook post on Saturday, nothing scheduled">
 </picture>
 
 The business in these pictures is invented. The numbers are demo data, not a customer.
