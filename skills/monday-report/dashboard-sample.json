@@ -1,0 +1,40 @@
+{
+  "meta": {
+    "title": "Monday report",
+    "accounts": [
+      {"platform": "instagram", "handle": "@nehayoga.demo", "url": "https://www.instagram.com/nehayoga.demo/"},
+      {"platform": "facebook", "handle": "Neha's Yoga Studio (demo)", "url": "https://www.facebook.com/"},
+      {"platform": "youtube", "handle": "Neha Yoga (demo)", "url": "https://www.youtube.com/"}
+    ],
+    "platforms": ["instagram", "facebook", "youtube"],
+    "start": "Dec 08", "end": "Dec 14, 2026",
+    "baselineLabel": "the median of the 4 weeks before",
+    "generated": "Dec 15, 2026", "timezone": "America/Chicago",
+    "verdict": "Instagram carried the week at 1.6x its usual, and a Facebook post was the best post anywhere at 3.1x. YouTube had nothing new this week.",
+    "footnote": "Example data: an invented yoga studio."
+  },
+  "kpis": [
+    {"platform": "instagram", "label": "Views this week", "value": 4210, "baseline": 2630, "hero": true, "vsLabel": "usual week", "sub": "1.6x your usual week of 2,630"},
+    {"platform": "instagram", "label": "Posts this week", "value": 4},
+    {"platform": "instagram", "label": "Followers", "value": 1382, "note": "+19 since last report"},
+    {"platform": "facebook", "label": "Views this week", "value": 1140, "baseline": 950, "hero": true, "vsLabel": "usual week", "sub": "1.2x your usual week of 950"},
+    {"platform": "facebook", "label": "Posts this week", "value": 2},
+    {"platform": "facebook", "label": "Followers", "value": 610},
+    {"platform": "youtube", "label": "Organic views this week", "value": 690, "baseline": 860, "hero": true, "vsLabel": "usual week", "sub": "0.8x your usual week of 860; 1,200 ad views left out; through Dec 12"},
+    {"platform": "youtube", "label": "Posts this week", "value": 0, "note": "last post Nov 29"},
+    {"platform": "youtube", "label": "Subscribers", "value": 245, "note": "+3 this week"}
+  ],
+  "blocks": [
+    {"type": "cards", "title": "This week", "top": true, "items": [
+      {"title": "Five-minute desk stretch", "tag": "Best post anywhere", "tagStatus": "winner", "meta": "Facebook · Dec 9 · 620 views so far", "body": "3.1x your usual Facebook post of 200.", "evidence": ["Outlier against the Page's last 28 days"]},
+      {"title": "Instagram", "tag": "Fastest-growing", "tagStatus": "keep", "meta": "1.6x its usual week", "body": "Compared by each platform's own usual week, never by raw views.", "evidence": ["Facebook 1.2x", "YouTube 0.8x (organic)"]}
+    ]},
+    {"type": "list", "title": "This week's decision, then two more", "top": true, "wide": true, "items": [
+      "Decision: post a YouTube Short again. Nothing for 16 days; model it on your most-viewed Short of the last 28 days.",
+      "Make one more desk-stretch post on Facebook and cut it as an Instagram reel (that post was 3.1x).",
+      "Judge YouTube on organic views next week too: 1,200 of its 1,890 views were ads."
+    ]}
+  ],
+  "notes": ["Instagram and Facebook views may include ads; Otto can't split them out.", "YouTube numbers run 2 days behind: its week is Dec 6 to Dec 12."],
+  "notesTitle": "Good to know"
+}

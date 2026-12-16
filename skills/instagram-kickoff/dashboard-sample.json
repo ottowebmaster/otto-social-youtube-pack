@@ -1,0 +1,196 @@
+{
+ "meta": {
+  "title": "Instagram kickoff",
+  "accounts": [
+   {
+    "platform": "instagram",
+    "handle": "@priyaceramics_demo"
+   }
+  ],
+  "platforms": [
+   "instagram"
+  ],
+  "start": "Oct 09",
+  "end": "Dec 13, 2026",
+  "baselineLabel": "your usual (median views, last 28 days)",
+  "generated": "Dec 15, 2026",
+  "timezone": "America/Chicago",
+  "verdict": "How-to posts carry this account: 9 of your 29 scored posts are at 2x your usual or more, and every one of them is a how-to. Long shop-update captions sit at 0.4x.",
+  "footnote": "Demo data: an invented ceramics studio."
+ },
+ "blocks": [
+  {
+   "type": "stats",
+   "title": "Your usual",
+   "top": true,
+   "items": [
+    {
+     "label": "Usual views per reel",
+     "value": 1040,
+     "note": "8 reels, last 28 days"
+    },
+    {
+     "label": "Usual views per image or carousel",
+     "value": 720,
+     "note": "compared with your other posts (7)"
+    },
+    {
+     "label": "Posts scored",
+     "value": 29,
+     "note": "Oct 9 to Dec 13"
+    },
+    {
+     "label": "At 2x your usual or more",
+     "value": 9
+    },
+    {
+     "label": "Followers",
+     "value": 2340
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Best posts",
+   "top": true,
+   "columns": [
+    {
+     "key": "p",
+     "label": "Post"
+    },
+    {
+     "key": "d",
+     "label": "Date"
+    },
+    {
+     "key": "f",
+     "label": "Format"
+    },
+    {
+     "key": "v",
+     "label": "Views",
+     "num": true
+    },
+    {
+     "key": "x",
+     "label": "vs usual",
+     "num": true,
+     "fmt": "x"
+    },
+    {
+     "key": "l",
+     "label": "Label",
+     "pill": true
+    }
+   ],
+   "rows": [
+    {
+     "p": "Pulling a 30 cm vase wall",
+     "d": "Nov 27",
+     "f": "reel",
+     "v": 4600,
+     "x": 4.4,
+     "l": "winner"
+    },
+    {
+     "p": "Why my handles stopped cracking",
+     "d": "Nov 7",
+     "f": "reel",
+     "v": 3900,
+     "x": 3.8,
+     "l": "winner"
+    },
+    {
+     "p": "Three tools I use on every mug",
+     "d": "Oct 18",
+     "f": "reel",
+     "v": 3300,
+     "x": 3.2,
+     "l": "winner"
+    }
+   ],
+   "wide": true
+  },
+  {
+   "type": "table",
+   "title": "Weakest posts",
+   "columns": [
+    {
+     "key": "p",
+     "label": "Post"
+    },
+    {
+     "key": "d",
+     "label": "Date"
+    },
+    {
+     "key": "f",
+     "label": "Format"
+    },
+    {
+     "key": "v",
+     "label": "Views",
+     "num": true
+    },
+    {
+     "key": "x",
+     "label": "vs usual",
+     "num": true,
+     "fmt": "x"
+    }
+   ],
+   "rows": [
+    {
+     "p": "Market dates for December: two Saturdays",
+     "d": "Dec 9",
+     "f": "reel",
+     "v": 310,
+     "x": 0.3
+    },
+    {
+     "p": "Restock alert. The tall vases",
+     "d": "Nov 21",
+     "f": "reel",
+     "v": 280,
+     "x": 0.3
+    }
+   ],
+   "wide": true
+  },
+  {
+   "type": "bars",
+   "title": "Traits by median views",
+   "wide": true,
+   "items": [
+    {
+     "label": "Posted in the evening",
+     "note": "12 posts · 2.2x",
+     "value": 2150
+    },
+    {
+     "label": "Short caption",
+     "note": "22 posts · 1.7x",
+     "value": 1275
+    },
+    {
+     "label": "Carousel",
+     "note": "5 posts · 1.9x",
+     "value": 1200
+    },
+    {
+     "label": "Medium caption",
+     "note": "7 posts · 0.4x",
+     "value": 350
+    }
+   ],
+   "note": "Evening posts and short captions are mostly the same how-to posts: these traits travel together."
+  },
+  {
+   "type": "list",
+   "title": "Not judged",
+   "items": [
+    "Reel length and covers: not in Otto's data."
+   ]
+  }
+ ]
+}

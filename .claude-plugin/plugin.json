@@ -1,0 +1,12 @@
+{
+  "name": "otto-social-youtube-pack",
+  "version": "0.1.7",
+  "description": "Both creator packs plus one-video-into-five-posts and one weekly report for every platform.",
+  "author": {
+    "name": "Otto Webmaster",
+    "url": "https://ottowebmaster.com"
+  },
+  "license": "MIT",
+  "homepage": "https://ottowebmaster.com",
+  "repository": "https://github.com/ottowebmaster/otto-social-youtube-pack"
+}

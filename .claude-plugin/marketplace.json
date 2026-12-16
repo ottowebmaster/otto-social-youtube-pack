@@ -1,0 +1,14 @@
+{
+  "name": "otto-social-youtube-pack",
+  "owner": {
+    "name": "Otto Webmaster"
+  },
+  "plugins": [
+    {
+      "name": "otto-social-youtube-pack",
+      "source": "./",
+      "description": "Both creator packs plus one-video-into-five-posts and one weekly report for every platform.",
+      "version": "0.1.7"
+    }
+  ]
+}
