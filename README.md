@@ -12,7 +12,7 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-0b0b0b" alt="MIT license"></a>
   <img src="https://img.shields.io/badge/skills-39-0b0b0b" alt="39 skills">
   <img src="https://img.shields.io/badge/prompts-6-0b0b0b" alt="6 prompts">
-  <img src="https://img.shields.io/badge/version-0.1.8-0b0b0b" alt="version 0.1.8">
+  <img src="https://img.shields.io/badge/version-0.1.9-0b0b0b" alt="version 0.1.9">
 </p>
 
 ---
@@ -31,7 +31,7 @@ Ask for one weekly report across every channel.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/result-dark.webp">
-  <img src="assets/result-light.webp" alt="Demo Monday report for Neha's yoga: YouTube 9,100 views at 1.4 times its usual week, Instagram 4,200, Facebook 1,600">
+  <img src="assets/result-light.webp" alt="Demo Monday report for Neha's yoga: YouTube 91,400 views at 1.4 times its usual week, Instagram 42,300, Facebook 16,100">
 </picture>
 
 One video becomes a Short, a reel and a Page post, on different days.
